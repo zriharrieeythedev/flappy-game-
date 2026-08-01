@@ -15,12 +15,12 @@ A simple and fun **2D Flappy Bird** game developed using **Unity** and **C#**. T
 
 * **Game Engine:** Unity
 * **Programming Language:** C#
-* **Platform:** PC (Windows)
+* **Platform:** Android
 
 ## 🚀 How to Play
 
 1. Launch the game.
-2. Press **Space** or click the **left mouse button** to make the bird flap.
+2. touch screen to make fly the bird
 3. Fly through the gaps between the pipes.
 4. Avoid hitting the pipes or the ground.
 5. Try to achieve the highest score possible.
@@ -32,9 +32,6 @@ A simple and fun **2D Flappy Bird** game developed using **Unity** and **C#**. T
 * `Scenes/` – Main game scene
 * `Prefabs/` – Reusable game objects
 
-## 📸 Screenshots
-
-Add gameplay screenshots here.
 
 ## 🔮 Future Improvements
 
@@ -46,7 +43,7 @@ Add gameplay screenshots here.
 
 ## 👨‍💻 Author
 
-Developed by **[Your Name]**
+Developed by **zriharrieeythedev**
 
 ## 📄 License
 
